@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Убей кротов</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .stats {
+            margin: 10px;
+        }
+        .hole-game {
+            display: flex;
+            flex-wrap: wrap;
+            width: 300px;
+            gap: 10px;
+            margin: 0 auto;
+        }
+        .hole {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background-color: #ccc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+        .hole_has-mole {
+            background-color: transparent;
+            background-image: url('https://i.pinimg.com/736x/3f/1d/72/3f1d721c1a4ebc34041fa4456c9def0f.jpg');
+            background-size: contain;
+        }
+    </style>
+</head>
+<body>
+    <div class="stats">
+        <div>Убито кротов: <span id="killed">0</span></div>
+        <div>Промахов: <span id="missed">0</span></div>
+    </div>
+    <div class="hole-game">
+        <div class="hole" id="hole1"></div>
+        <div class="hole" id="hole2"></div>
+        <div class="hole" id="hole3"></div>
+        <div class="hole" id="hole4"></div>
+        <div class="hole" id="hole5"></div>
+        <div class="hole" id="hole6"></div>
+        <div class="hole" id="hole7"></div>
+        <div class="hole" id="hole8"></div>
+        <div class="hole" id="hole9"></div>
+    </div>
+    <script src="task.js"></script>
+</body>
+</html>
